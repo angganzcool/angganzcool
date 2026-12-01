@@ -30,14 +30,15 @@
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3>🌲 <a href="https://github.com/angganzcool/Jaga-Hutan">Jaga-Hutan</a></h3>
-      <p><strong>AI &amp; Satellite Wildfire Early Warning System</strong></p>
+      <h3>🌲 <a href="https://github.com/angganzcool/Jaga-Hutan">Jaga-Hutan (Karhutla)</a></h3>
+      <p><strong>Sistem Peringatan Dini Karhutla (Kebakaran Hutan &amp; Lahan) Indonesia</strong></p>
       <ul>
-        <li>Pemantauan titik panas (<em>hotspot</em>) satelit NASA FIRMS secara <em>real-time</em></li>
-        <li>Peringatan dini otomatis via Telegram &amp; WhatsApp</li>
-        <li>Dashboard peta interaktif berbasis Leaflet GIS</li>
+        <li>Pemantauan titik panas (<em>hotspot</em>) Karhutla satelit NASA FIRMS secara <em>real-time</em></li>
+        <li>Peringatan dini Karhutla otomatis via Telegram &amp; WhatsApp</li>
+        <li>Dashboard peta sebaran Karhutla interaktif berbasis Leaflet GIS</li>
       </ul>
       <p>
+        <a href="https://jagahutan.humblee.shop"><strong>🌐 Live Dashboard</strong></a> ·
         <a href="https://github.com/angganzcool/Jaga-Hutan"><strong>📦 Lihat Repositori</strong></a>
       </p>
     </td>
